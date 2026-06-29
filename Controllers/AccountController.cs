@@ -40,7 +40,7 @@ public class AccountController : Controller
         var emailExists = await _dbContext.AppUsers.AnyAsync(user => user.Email == email);
         if (emailExists)
         {
-            ModelState.AddModelError(nameof(model.Email), "Konto z tym adresem email juz istnieje.");
+            ModelState.AddModelError(nameof(model.Email), "Konto z tym adresem email już istnieje.");
             return View(model);
         }
 
