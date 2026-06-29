@@ -40,7 +40,7 @@ public class AccountController : Controller
         var emailExists = await _dbContext.AppUsers.AnyAsync(user => user.Email == email);
         if (emailExists)
         {
-            ModelState.AddModelError(nameof(model.Email), "Konto z tym adresem email już istnieje.");
+            ModelState.AddModelError(nameof(model.Email), "An account with this email address already exists.");
             return View(model);
         }
 
@@ -119,6 +119,6 @@ public class AccountController : Controller
 
     private void AddInvalidLoginError()
     {
-        ModelState.AddModelError(string.Empty, "Nieprawidłowy email lub hasło.");
+        ModelState.AddModelError(string.Empty, "Invalid email or password.");
     }
 }

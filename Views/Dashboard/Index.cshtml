@@ -6,12 +6,12 @@
 
 <div class="d-flex justify-content-between align-items-center mb-3">
     <h1 class="mb-0">Dashboard</h1>
-    <a class="btn btn-primary" asp-controller="Dashboard" asp-action="Create">Nowa notatka</a>
+    <a class="btn btn-primary" asp-controller="Dashboard" asp-action="Create">New note</a>
 </div>
 
 @if (!Model.Any())
 {
-    <p>Nie masz jeszcze żadnych notatek.</p>
+    <p>You do not have any notes yet.</p>
 }
 else
 {
